@@ -1,6 +1,6 @@
 # AI エージェント関連 GitHub リポジトリ ランキング
 
-取得日時: **2026-11-30 07:28 UTC**　/　対象: **846 リポジトリ**　/　記録回数: **18 回**
+取得日時: **2026-12-07 07:24 UTC**　/　対象: **841 リポジトリ**　/　記録回数: **19 回**
 
 対象トピック: `ai-agent`, `ai-agents`, `llm-agent`, `llm-agents`, `agentic-ai`, `autonomous-agents`, `multi-agent`, `agent-framework`, `agents`, `mcp`, `model-context-protocol`
 
@@ -10,36 +10,36 @@
 
 | # | リポジトリ | ★ | 言語 | 最終更新 | 説明 |
 |---:|---|---:|---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 483,778 | TypeScript | 2026-11-30 | Reverse engineer anything with agents, from app behavior down to nati… |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 313,173 | JavaScript | 2026-11-30 | The agent harness performance optimization system. Skills, instincts,… |
-| 3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 288,964 | TypeScript | 2026-11-28 | DeepSeek Harness: Everything is a Plugin. |
-| 4 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 267,095 | Python | 2026-11-30 | The agent that grows with you |
-| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 213,192 | TypeScript | 2026-11-30 | Knowledge infrastructure to make your agents smarter. Search, scrape … |
-| 6 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 212,527 | TypeScript | 2026-11-30 | Fair-code workflow automation platform with native AI capabilities. C… |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 201,690 | JavaScript | 2026-11-22 | Makes your AI agent think like the laziest senior dev in the room. Th… |
-| 8 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,235 | Python | 2026-11-30 | AutoGPT is the vision of accessible AI for everyone, to use and to bu… |
-| 9 | [langgenius/dify](https://github.com/langgenius/dify) | 162,134 | Python | 2026-11-30 | Build Agentic workflows, RAG pipelines, with rich AI model and tool s… |
-| 10 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 159,842 | Svelte | 2026-11-27 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| 11 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 158,093 | Rust | 2026-11-30 | A cross-platform desktop All-in-One assistant for Claude Code, Codex,… |
-| 12 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,029 | Python | 2026-11-30 | Langflow is a powerful tool for building and deploying AI-powered age… |
-| 13 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 155,119 | Python | 2026-11-28 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
-| 14 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,170 | Python | 2026-11-30 | The agent engineering platform. |
-| 15 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 146,283 | Python | 2026-11-29 | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
-| 16 | [stablyai/orca](https://github.com/stablyai/orca) | 145,943 | TypeScript | 2026-11-30 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 17 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 123,237 | JavaScript | 2026-11-26 | Agent skills that give coding agents taste: art direction, reference … |
-| 18 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122,374 | Python | 2026-11-30 | Browser Use: open source browser agent infrastructure |
-| 19 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 120,717 | TypeScript | 2026-11-30 | Persistent Context Across Sessions for Every Agent –  Captures everyt… |
-| 20 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 118,280 | TypeScript | 2026-11-30 | The open-source app everyone uses to manage agents at work |
-| 21 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 116,007 | Python | 2026-11-24 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
-| 22 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 109,402 | TypeScript | 2026-11-30 | An open-source AI agent that brings the power of Gemini directly into… |
-| 23 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 107,146 | Python | 2026-11-29 | 🕷️ The BEST Web Scraping framework that handles everything from a si… |
-| 24 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 105,570 | Rust | 2026-11-30 | π RuView turns commodity WiFi signals into real-time spatial intellig… |
-| 25 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,566 | JavaScript | 2026-11-30 | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
-| 26 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,659 |  | 2026-11-29 | A collection of MCP servers. |
-| 27 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 94,922 | Go | 2026-11-30 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation… |
-| 28 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 92,910 | TypeScript | 2026-11-30 | Open-source AI video editor: edit your own footage, or create and rem… |
-| 29 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,339 | TypeScript | 2026-11-30 | Real-time global intelligence dashboard. AI-powered news aggregation,… |
-| 30 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 91,235 | TypeScript | 2026-11-30 | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (… |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 491,736 | TypeScript | 2026-12-07 | Reverse engineer anything, Reimagine everything. RE anything from app… |
+| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 317,866 | JavaScript | 2026-12-07 | The agent harness performance optimization system. Skills, instincts,… |
+| 3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291,709 | TypeScript | 2026-12-05 | DeepSeek Harness: Everything is a Plugin. |
+| 4 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268,843 | Python | 2026-12-07 | The agent that grows with you |
+| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217,702 | TypeScript | 2026-12-06 | Firecrawl is the knowledge infrastructure to make your agents smarter… |
+| 6 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213,373 | TypeScript | 2026-12-07 | Fair-code workflow automation platform with native AI capabilities. C… |
+| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206,147 | JavaScript | 2026-11-22 | Makes your AI agent think like the laziest senior dev in the room. Th… |
+| 8 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,326 | Python | 2026-12-07 | AutoGPT gives you a team of AI experts for research, content, sales, … |
+| 9 | [langgenius/dify](https://github.com/langgenius/dify) | 162,552 | Python | 2026-12-07 | Build Agentic workflows, RAG pipelines, with rich AI model and tool s… |
+| 10 | [stablyai/orca](https://github.com/stablyai/orca) | 161,358 | TypeScript | 2026-12-07 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 11 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160,409 | Svelte | 2026-12-07 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| 12 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 159,580 | Rust | 2026-12-07 | A cross-platform desktop All-in-One assistant for Claude Code, Codex,… |
+| 13 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,934 | Python | 2026-12-06 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
+| 14 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,133 | Python | 2026-12-07 | Langflow is a powerful tool for building and deploying AI-powered age… |
+| 15 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 150,463 | Python | 2026-12-07 | The agent engineering platform. |
+| 16 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 147,107 | Python | 2026-12-05 | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
+| 17 | [garrytan/gstack](https://github.com/garrytan/gstack) | 142,751 | TypeScript | 2026-12-07 | Ship agent-written code you can trust: review, QA, a destructive-comm… |
+| 18 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 126,512 | JavaScript | 2026-12-04 | Agent skills that give coding agents taste: art direction, reference … |
+| 19 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 122,926 | Python | 2026-12-07 | Browser Use: open source browser agent infrastructure |
+| 20 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122,059 | TypeScript | 2026-12-06 | Persistent Context Across Sessions for Every Agent –  Captures everyt… |
+| 21 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 120,057 | TypeScript | 2026-12-07 | The open-source app everyone uses to manage agents at work |
+| 22 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,717 | Python | 2026-12-04 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
+| 23 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 109,719 | TypeScript | 2026-12-07 | An open-source AI agent that brings the power of Gemini directly into… |
+| 24 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 108,346 | Python | 2026-12-06 | 🕷️ The BEST Web Scraping framework that handles everything from a si… |
+| 25 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | 106,359 | Rust | 2026-12-07 | π RuView turns commodity WiFi signals into real-time spatial intellig… |
+| 26 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 104,722 | JavaScript | 2026-12-07 | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
+| 27 | [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 98,896 |  | 2026-12-03 | A collection of MCP servers. |
+| 28 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 96,810 | TypeScript | 2026-12-07 | Open-source AI video editor: edit your own footage, or create and rem… |
+| 29 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,425 | JavaScript | 2026-12-07 | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
+| 30 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,254 | Go | 2026-12-07 | RAGFlow is an agent-native database: a Retrieval-Augmented Generation… |
 
 ---
 
@@ -57,116 +57,117 @@
 
 | # | リポジトリ | ★ | 作成日 | 言語 | 説明 |
 |---:|---|---:|---|---|---|
-| 1 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 5,925 | 2026-11-10 | TypeScript | MR Office — the open-source editors of the AI office suite closest to… |
-| 2 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 2,802 | 2026-11-19 | TypeScript | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskt… |
-| 3 | [JosssphZhou/poki](https://github.com/JosssphZhou/poki) | 2,333 | 2026-11-05 | Swift | Poki uses your iPhone like you do. An open-source agent app that runs… |
-| 4 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | 2,121 | 2026-11-09 | TypeScript | Open-source, self-hosted Slack alternative where your team and AI age… |
-| 5 | [jackson-cmd/risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) | 506 | 2026-11-12 | Python | AI trading agents for US stocks with news backtesting that can't see … |
+| 1 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | 6,319 | 2026-11-10 | TypeScript | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  … |
+| 2 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 4,460 | 2026-11-19 | TypeScript | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskt… |
+| 3 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 4,002 | 2026-11-17 | Python | Freehand is an agent harness that leaves the decisions to the model: … |
+| 4 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | 2,233 | 2026-11-09 | TypeScript | Open-source, self-hosted Slack alternative where your team and AI age… |
+| 5 | [brainintelli/BioSignal-Guided-LLM-Reinf…](https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning) | 690 | 2026-11-24 | Python | Biosignal-guided reinforcement learning for LLM agents: offline organ… |
+| 6 | [jackson-cmd/risk-aware-trading-agents](https://github.com/jackson-cmd/risk-aware-trading-agents) | 540 | 2026-11-12 | Python | AI trading agents for US stocks with news backtesting that can't see … |
 
 ### 直近3ヶ月に登場した新顔ランキング
 
 | # | リポジトリ | ★ | 作成日 | 言語 | 説明 |
 |---:|---|---:|---|---|---|
-| 1 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 90,949 | 2026-09-24 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
-| 2 | [yetone/magpie](https://github.com/yetone/magpie) | 43,425 | 2026-09-23 | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pl… |
-| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 34,787 | 2026-10-25 | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 26,065 | 2026-10-08 | Go | Actively maintained ARTEX: AI autonomous penetration testing system. … |
-| 5 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 24,084 | 2026-09-13 | Python | Open-source plugin for designing and reviewing software with agents |
-| 6 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 22,957 | 2026-09-26 | JavaScript | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
-| 7 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 12,779 | 2026-09-03 | Python | Local video editor for coding agents: 42 FFmpeg tools with a machine-… |
-| 8 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | 10,318 | 2026-10-29 | Kotlin | An on-device AI agent for Android that operates apps and the web to g… |
-| 9 | [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 9,362 | 2026-10-07 | JavaScript | A team of long-lived bots for DeepSeek Harness, with main bots, bot-t… |
-| 10 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 9,148 | 2026-10-29 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi… |
-| 11 | [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 9,141 | 2026-10-24 | Python | 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 |
-| 12 | [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 8,251 | 2026-10-13 | Python | Experience-Driven Black-Box Cost Control for Coding Agents |
-| 13 | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | 6,721 | 2026-10-02 | JavaScript | Answer me with HTML — an agent skill that answers hard questions with… |
-| 14 | [vAPI-Network/vapi-network](https://github.com/vAPI-Network/vapi-network) | 6,009 | 2026-10-02 | TypeScript | Buyer-controlled client for x402 API payments in USDC on Base. |
-| 15 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | 5,925 | 2026-11-10 | TypeScript | MR Office — the open-source editors of the AI office suite closest to… |
-| 16 | [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | 5,613 | 2026-10-11 | Swift | Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay… |
-| 17 | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 5,415 | 2026-10-03 | Go | Global edition of ARTEX — an LLM multi-agent autonomous penetration-t… |
-| 18 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | 3,738 | 2026-09-08 | TypeScript | Topic in, narrated explainer video out. A Claude Code / Codex skill t… |
-| 19 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 2,802 | 2026-11-19 | TypeScript | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskt… |
-| 20 | [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 2,711 | 2026-10-30 | Python | The first fruit of the Nüwa tree — an autonomous AI pentest legion (6… |
-| 21 | [JosssphZhou/poki](https://github.com/JosssphZhou/poki) | 2,333 | 2026-11-05 | Swift | Poki uses your iPhone like you do. An open-source agent app that runs… |
-| 22 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | 2,121 | 2026-11-09 | TypeScript | Open-source, self-hosted Slack alternative where your team and AI age… |
-| 23 | [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic) | 1,999 | 2026-09-28 | JavaScript | Open-source AI video style cloning for 2D animation. Give it a refere… |
-| 24 | [reason-machines/reason-network](https://github.com/reason-machines/reason-network) | 1,841 | 2026-10-16 | Rust | Reason Network: your team's coding agents, talking to each other. The… |
-| 25 | [Jakeschincariol/arena-skill](https://github.com/Jakeschincariol/arena-skill) | 1,650 | 2026-09-27 | Python | When Claude keeps giving you bad answers, make 100 versions of it fig… |
-| 26 | [reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA) | 1,437 | 2026-10-16 | Python | Open, source-backed catalog of computer-use agents: reviewed papers, … |
-| 27 | [ruc-datalab/EvoOntology](https://github.com/ruc-datalab/EvoOntology) | 1,361 | 2026-09-15 | Python | EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOnt… |
-| 28 | [ant-research/AntOmniEvo](https://github.com/ant-research/AntOmniEvo) | 1,239 | 2026-09-15 | Python | An auto-evolution framework that optimizes anything — your 7×24 team … |
-| 29 | [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) | 1,220 | 2026-10-08 | HTML | RSI-Anything: Unlocking Recursive Self-Improvement with World Models |
-| 30 | [agents-universe/agents-universe](https://github.com/agents-universe/agents-universe) | 1,044 | 2026-09-10 | Python | 不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象… |
+| 1 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,425 | 2026-09-24 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
+| 2 | [yetone/magpie](https://github.com/yetone/magpie) | 46,393 | 2026-09-23 | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pl… |
+| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 39,807 | 2026-10-25 | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 33,630 | 2026-10-08 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-a… |
+| 5 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 26,492 | 2026-09-26 | JavaScript | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
+| 6 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 25,592 | 2026-09-13 | Python | Open-source plugin for designing and reviewing software with agents |
+| 7 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | 10,927 | 2026-10-29 | Kotlin | An on-device AI agent for Android that operates apps and the web to g… |
+| 8 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 10,215 | 2026-10-29 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi… |
+| 9 | [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 9,953 | 2026-10-07 | JavaScript | A team of long-lived bots for DeepSeek Harness, with main bots, bot-t… |
+| 10 | [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 9,446 | 2026-10-24 | Python | 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 |
+| 11 | [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | 8,441 | 2026-10-13 | Python | Experience-Driven Black-Box Cost Control for Coding Agents |
+| 12 | [n8n-io/nod](https://github.com/n8n-io/nod) | 7,017 | 2026-09-25 | TypeScript | Open source personal agent with its own computer. It chases invoices,… |
+| 13 | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) | 6,866 | 2026-10-02 | JavaScript | Answer me with HTML — an agent skill that answers hard questions with… |
+| 14 | [simplexai-labs/linger](https://github.com/simplexai-labs/linger) | 6,319 | 2026-11-10 | TypeScript | Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  … |
+| 15 | [vAPI-Network/vapi-network](https://github.com/vAPI-Network/vapi-network) | 6,269 | 2026-10-02 | TypeScript | Buyer-controlled client for x402 API payments in USDC on Base. |
+| 16 | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | 6,059 | 2026-10-03 | Go | Global edition of ARTEX — an LLM multi-agent autonomous penetration-t… |
+| 17 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | 4,460 | 2026-11-19 | TypeScript | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskt… |
+| 18 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 4,293 | 2026-09-27 | TypeScript | Turn any website into an API your agent can call. Learns from the sit… |
+| 19 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | 4,002 | 2026-11-17 | Python | Freehand is an agent harness that leaves the decisions to the model: … |
+| 20 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | 3,934 | 2026-09-08 | TypeScript | Topic in, narrated explainer video out. A Claude Code / Codex skill t… |
+| 21 | [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) | 2,937 | 2026-10-30 | Python | The first fruit of the Nüwa tree — an autonomous AI pentest legion (6… |
+| 22 | [JosssphZhou/poki](https://github.com/JosssphZhou/poki) | 2,484 | 2026-11-05 | Swift | Poki uses your iPhone like you do. An open-source agent app that runs… |
+| 23 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | 2,233 | 2026-11-09 | TypeScript | Open-source, self-hosted Slack alternative where your team and AI age… |
+| 24 | [edenfunf/reelmimic](https://github.com/edenfunf/reelmimic) | 2,072 | 2026-09-28 | JavaScript | Open-source AI video style cloning for 2D animation. Give it a refere… |
+| 25 | [reason-machines/reason-network](https://github.com/reason-machines/reason-network) | 1,882 | 2026-10-16 | Rust | Reason Network: your team's coding agents, talking to each other. The… |
+| 26 | [Jakeschincariol/arena-skill](https://github.com/Jakeschincariol/arena-skill) | 1,709 | 2026-09-27 | Python | When Claude keeps giving you bad answers, make 100 versions of it fig… |
+| 27 | [reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA) | 1,544 | 2026-10-16 | Python | Open, source-backed catalog of computer-use agents: reviewed papers, … |
+| 28 | [ruc-datalab/EvoOntology](https://github.com/ruc-datalab/EvoOntology) | 1,393 | 2026-09-15 | Python | EvoOntology: A Self-Evolving Ontology Layer for Data Agents ⚙️ EvoOnt… |
+| 29 | [ant-research/AntOmniEvo](https://github.com/ant-research/AntOmniEvo) | 1,243 | 2026-09-15 | Python | An auto-evolution framework that optimizes anything — your 7×24 team … |
+| 30 | [Gen-Verse/RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) | 1,233 | 2026-10-08 | HTML | RSI-Anything: Unlocking Recursive Self-Improvement with World Models |
 
 ### 直近6ヶ月に登場した新顔ランキング
 
 | # | リポジトリ | ★ | 作成日 | 言語 | 説明 |
 |---:|---|---:|---|---|---|
-| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 288,964 | 2026-08-13 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 201,690 | 2026-06-12 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. Th… |
-| 3 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 90,949 | 2026-09-24 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
-| 4 | [yetone/magpie](https://github.com/yetone/magpie) | 43,425 | 2026-09-23 | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pl… |
-| 5 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 34,787 | 2026-10-25 | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 6 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 31,907 | 2026-07-29 | TypeScript | Clone any viral video with AI agents. Not just a script, the whole wo… |
-| 7 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 29,173 | 2026-08-11 | TypeScript | Open-source Grok Bot alternative with a virtual machine that bots can… |
-| 8 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 26,065 | 2026-10-08 | Go | Actively maintained ARTEX: AI autonomous penetration testing system. … |
-| 9 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 24,739 | 2026-07-18 | JavaScript | Open-source gym & body-weight tracker, now in the App Store (iPhone +… |
-| 10 | [lexmount/moli](https://github.com/lexmount/moli) | 24,677 | 2026-08-10 | Rust | Best headless browser for AI agents. Lite, Fast, High-Compatibility. … |
-| 11 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 24,084 | 2026-09-13 | Python | Open-source plugin for designing and reviewing software with agents |
-| 12 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 23,632 | 2026-07-19 | TypeScript | AI video skill for Claude Code & Codex — cinematic, editable product … |
-| 13 | [jub0t/Concat](https://github.com/jub0t/Concat) | 23,406 | 2026-08-25 | Rust | The open-source CapCut alternative. |
-| 14 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 22,957 | 2026-09-26 | JavaScript | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
-| 15 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | 22,811 | 2026-06-30 | Rust | AI search engine and MCP server for bots and agents. One Rust binary … |
-| 16 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13,157 | 2026-07-31 | TypeScript | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdow… |
-| 17 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 12,779 | 2026-09-03 | Python | Local video editor for coding agents: 42 FFmpeg tools with a machine-… |
-| 18 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 12,659 | 2026-07-08 | Python | A smarter, self-hosted AI assistant — multi-user, multi-agent. |
-| 19 | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | 11,853 | 2026-06-09 | TypeScript | Practical patterns, starters & CLI tools for loop engineering with AI… |
-| 20 | [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | 11,608 | 2026-06-11 | Python | Omnigent is an open-source AI agent framework and meta-harness: orche… |
-| 21 | [spinabot/brigade](https://github.com/spinabot/brigade) | 11,396 | 2026-06-19 | TypeScript | Brigade — Your personal intelligence, built enterprise-grade |
-| 22 | [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | 11,351 | 2026-06-10 | JavaScript | An AI-agent skill that generates browser-editable presentations from … |
-| 23 | [makecindy/cindy](https://github.com/makecindy/cindy) | 10,822 | 2026-07-22 | TypeScript | Consider it done. The open-source AI agent that works out of the box … |
-| 24 | [tigerless-labs/autoharness](https://github.com/tigerless-labs/autoharness) | 10,380 | 2026-06-09 | Python | Building the self-learning layer next-gen agents will ship with, lear… |
-| 25 | [shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi) | 10,343 | 2026-07-20 | Python | 一个先接住情绪、再分析关系并给出可执行策略的 Codex 恋爱军师，内置心理、法律、社会、人文、哲学、婚姻家庭与性学知识库，支持多元关系。 |
-| 26 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | 10,318 | 2026-10-29 | Kotlin | An on-device AI agent for Android that operates apps and the web to g… |
-| 27 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 9,928 | 2026-07-15 | Python | OpenRouter for agent tools. Join community here: https://discord.gg/6… |
-| 28 | [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 9,362 | 2026-10-07 | JavaScript | A team of long-lived bots for DeepSeek Harness, with main bots, bot-t… |
-| 29 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 9,148 | 2026-10-29 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi… |
-| 30 | [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 9,141 | 2026-10-24 | Python | 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 |
+| 1 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291,709 | 2026-08-13 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206,147 | 2026-06-12 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. Th… |
+| 3 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,425 | 2026-09-24 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
+| 4 | [yetone/magpie](https://github.com/yetone/magpie) | 46,393 | 2026-09-23 | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pl… |
+| 5 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 39,807 | 2026-10-25 | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 6 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 33,630 | 2026-10-08 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-a… |
+| 7 | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | 32,632 | 2026-07-29 | TypeScript | Clone any viral video with AI agents. Not just a script, the whole wo… |
+| 8 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 31,094 | 2026-08-11 | TypeScript | Open-source Grok Bot alternative with a virtual machine that bots can… |
+| 9 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 26,492 | 2026-09-26 | JavaScript | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
+| 10 | [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) | 25,800 | 2026-07-18 | JavaScript | Open-source gym & body-weight tracker, now in the App Store (iPhone +… |
+| 11 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 25,592 | 2026-09-13 | Python | Open-source plugin for designing and reviewing software with agents |
+| 12 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 25,464 | 2026-07-19 | TypeScript | AI video skill for Claude Code & Codex — cinematic, editable product … |
+| 13 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | 25,172 | 2026-06-30 | Rust | AI search engine and MCP server for bots and agents. One Rust binary … |
+| 14 | [jub0t/Concat](https://github.com/jub0t/Concat) | 25,129 | 2026-08-25 | Rust | The open-source CapCut alternative. |
+| 15 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 14,829 | 2026-09-03 | Python | Local video editor for coding agents: 41 FFmpeg tools with a machine-… |
+| 16 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | 13,426 | 2026-07-31 | TypeScript | Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdow… |
+| 17 | [TencentCloud/Octop](https://github.com/TencentCloud/Octop) | 13,008 | 2026-07-08 | Python | A smarter, self-hosted AI assistant — multi-user, multi-agent. |
+| 18 | [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | 11,701 | 2026-06-11 | Python | Omnigent is an open-source AI agent framework and meta-harness: orche… |
+| 19 | [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | 11,598 | 2026-06-10 | JavaScript | An AI-agent skill that generates browser-editable presentations from … |
+| 20 | [spinabot/brigade](https://github.com/spinabot/brigade) | 11,392 | 2026-06-19 | TypeScript | Brigade — Your personal intelligence, built enterprise-grade |
+| 21 | [elie222/rakazo](https://github.com/elie222/rakazo) | 11,245 | 2026-08-13 | TypeScript | Open-source Grok Bot alternative. Choose your own model and sandbox. |
+| 22 | [makecindy/cindy](https://github.com/makecindy/cindy) | 11,048 | 2026-07-22 | TypeScript | Consider it done. The open-source AI agent that works out of the box … |
+| 23 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | 10,927 | 2026-10-29 | Kotlin | An on-device AI agent for Android that operates apps and the web to g… |
+| 24 | [shengjidaguai-china/goutoujunshi](https://github.com/shengjidaguai-china/goutoujunshi) | 10,575 | 2026-07-20 | Python | 一个先接住情绪、再分析关系并给出可执行策略的 Codex 恋爱军师，内置心理、法律、社会、人文、哲学、婚姻家庭与性学知识库，支持多元关系。 |
+| 25 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | 10,467 | 2026-07-15 | Python | OpenRouter for agent tools. Join community here: https://discord.gg/6… |
+| 26 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | 10,215 | 2026-10-29 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi… |
+| 27 | [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot) | 9,953 | 2026-10-07 | JavaScript | A team of long-lived bots for DeepSeek Harness, with main bots, bot-t… |
+| 28 | [rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner) | 9,446 | 2026-10-24 | Python | 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。 |
+| 29 | [shy3130/tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | 8,768 | 2026-06-18 | Python | TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 ¦ LLM能力驱使策略定制+个股分析+复盘 ¦ 自由接入第三… |
+| 30 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | 8,572 | 2026-07-08 | TypeScript | ThinkRail is the agentic IDE that gets better every time you use it |
 
 ### 直近1年に登場した新顔ランキング
 
 | # | リポジトリ | ★ | 作成日 | 言語 | 説明 |
 |---:|---|---:|---|---|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | 483,778 | 2026-04-14 | TypeScript | Reverse engineer anything with agents, from app behavior down to nati… |
-| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 313,173 | 2026-01-18 | JavaScript | The agent harness performance optimization system. Skills, instincts,… |
-| 3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 288,964 | 2026-08-13 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 201,690 | 2026-06-12 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. Th… |
-| 5 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 155,119 | 2026-04-03 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
-| 6 | [stablyai/orca](https://github.com/stablyai/orca) | 145,943 | 2026-03-17 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 7 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 123,237 | 2026-02-19 | JavaScript | Agent skills that give coding agents taste: art direction, reference … |
-| 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 118,280 | 2026-03-02 | TypeScript | The open-source app everyone uses to manage agents at work |
-| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 116,007 | 2026-02-24 | Python | Give your AI agent eyes to see the entire internet. Read & search Twi… |
-| 10 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 101,566 | 2026-04-15 | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
-| 11 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 92,910 | 2026-03-10 | TypeScript | Open-source AI video editor: edit your own footage, or create and rem… |
-| 12 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,339 | 2026-01-08 | TypeScript | Real-time global intelligence dashboard. AI-powered news aggregation,… |
-| 13 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 91,235 | 2026-02-13 | TypeScript | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (… |
-| 14 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 90,949 | 2026-09-24 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
-| 15 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 85,594 | 2026-04-04 | JavaScript | Open-source AI job search agent and job finder: scan job boards, scor… |
-| 16 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 84,367 | 2026-03-29 | Python | World's first open-source, agentic video production system. 12 produc… |
-| 17 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 84,294 | 2026-02-08 | TypeScript | The best way to control Claude Code, Codex and more from any computer… |
-| 18 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 81,283 | 2025-12-10 | Python | AI turns documents or topics into real, native PowerPoint decks—with … |
-| 19 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 81,192 | 2026-03-18 | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. |
-| 20 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,174 | 2026-01-07 | Python | Compress tool outputs, logs, files, and RAG chunks before they reach … |
-| 21 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 75,404 | 2026-01-10 | Python | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-… |
-| 22 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 73,972 | 2026-03-18 | Python | The job search that runs on your machine. AI job application framewor… |
-| 23 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,212 | 2025-12-03 | TypeScript | OmO: Just type "mass ulw" keyword with your prompt. Now you are the m… |
-| 24 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 64,391 | 2025-12-28 | Python | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
-| 25 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 63,488 | 2026-01-15 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
-| 26 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 60,763 | 2026-04-05 | Python | The best-benchmarked open-source AI memory system. And it's free. |
-| 27 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 55,138 | 2026-01-02 | Shell | Teach your agent to use Obsidian and open formats including Markdown,… |
-| 28 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | 53,580 | 2026-03-27 | Rust | the runtime your coding agents live on |
-| 29 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 50,572 | 2026-01-14 | Python | 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Ge… |
-| 30 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,452 | 2026-02-01 | Python | Your lightweight open-source personal agent. |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | 491,736 | 2026-04-14 | TypeScript | Reverse engineer anything, Reimagine everything. RE anything from app… |
+| 2 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 317,866 | 2026-01-18 | JavaScript | The agent harness performance optimization system. Skills, instincts,… |
+| 3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291,709 | 2026-08-13 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| 4 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206,147 | 2026-06-12 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. Th… |
+| 5 | [stablyai/orca](https://github.com/stablyai/orca) | 161,358 | 2026-03-17 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 6 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157,934 | 2026-04-03 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
+| 7 | [garrytan/gstack](https://github.com/garrytan/gstack) | 142,751 | 2026-03-11 | TypeScript | Ship agent-written code you can trust: review, QA, a destructive-comm… |
+| 8 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 126,512 | 2026-02-19 | JavaScript | Agent skills that give coding agents taste: art direction, reference … |
+| 9 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 120,057 | 2026-03-02 | TypeScript | The open-source app everyone uses to manage agents at work |
+| 10 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 117,717 | 2026-02-24 | Python | Give your AI agent eyes to see the entire internet. Read & search Twi… |
+| 11 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 104,722 | 2026-04-15 | JavaScript | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
+| 12 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 96,810 | 2026-03-10 | TypeScript | Open-source AI video editor: edit your own footage, or create and rem… |
+| 13 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 95,425 | 2026-09-24 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
+| 14 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 92,676 | 2026-02-13 | TypeScript | ~11.8B free tokens a month. 423 providers, 66 with free access. 284 f… |
+| 15 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91,571 | 2026-01-08 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MC… |
+| 16 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 91,536 | 2026-02-08 | TypeScript | The best way to control Claude Code, Codex and more from any computer… |
+| 17 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 86,963 | 2026-04-04 | JavaScript | Open-source AI job search agent and job finder: scan job boards, scor… |
+| 18 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 85,995 | 2026-03-29 | Python | World's first open-source, agentic video production system. 12 produc… |
+| 19 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 82,882 | 2025-12-10 | Python | AI turns documents or topics into real, native PowerPoint decks—with … |
+| 20 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 81,862 | 2026-03-18 | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. |
+| 21 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 81,651 | 2026-01-07 | Python | Compress tool outputs, logs, files, and RAG chunks before they reach … |
+| 22 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 76,498 | 2026-01-10 | Python | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-… |
+| 23 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 74,844 | 2026-03-18 | Python | The job search that runs on your machine. AI job application framewor… |
+| 24 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 66,048 | 2025-12-28 | Python | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
+| 25 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 64,845 | 2026-01-15 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
+| 26 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 60,857 | 2026-04-05 | Python | The best-benchmarked open-source AI memory system. And it's free. |
+| 27 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 56,902 | 2026-01-02 | Shell | Teach your agent to use Obsidian and open formats including Markdown,… |
+| 28 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | 54,536 | 2026-03-27 | Rust | the runtime your coding agents live on |
+| 29 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 50,958 | 2026-01-14 | Python | 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Ge… |
+| 30 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot) | 50,593 | 2026-02-01 | Python | Your lightweight open-source personal agent. |
 
 ---
 
@@ -176,124 +177,124 @@
 
 ### 直近1週間の star 増加ランキング
 
-比較対象: `2026-11-23` の記録（実際の間隔 7 日）
+比較対象: `2026-11-30` の記録（実際の間隔 7 日）
 
 | # | リポジトリ | 増加 | 増加率 | 現在の★ | 説明 |
 |---:|---|---:|---:|---:|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+12,503** | 9.4% | 145,943 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 2 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+11,681** | 16.1% | 84,294 | The best way to control Claude Code, Codex and more from any computer… |
-| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+9,485** | 57.2% | 26,065 | Actively maintained ARTEX: AI autonomous penetration testing system. … |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | **+9,253** | 1.9% | 483,778 | Reverse engineer anything with agents, from app behavior down to nati… |
-| 5 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+6,622** | 7.9% | 90,949 | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+5,929** | 2.9% | 213,192 | Knowledge infrastructure to make your agents smarter. Search, scrape … |
-| 7 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | **+5,159** | 37.5% | 18,934 | AutoClip｜The open-source OpusClip alternative — local-first AI clippi… |
-| 8 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **+4,640** | 2.4% | 201,690 | Makes your AI agent think like the laziest senior dev in the room. Th… |
-| 9 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+4,459** | 5.0% | 92,910 | Open-source AI video editor: edit your own footage, or create and rem… |
-| 10 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+4,406** | 14.5% | 34,787 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 11 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+4,015** | 1.3% | 313,173 | The agent harness performance optimization system. Skills, instincts,… |
-| 12 | [jub0t/Concat](https://github.com/jub0t/Concat) | **+3,707** | 18.8% | 23,406 | The open-source CapCut alternative. |
-| 13 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | **+3,321** | 17.0% | 22,811 | AI search engine and MCP server for bots and agents. One Rust binary … |
-| 14 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **+3,239** | 1.1% | 288,964 | DeepSeek Harness: Everything is a Plugin. |
-| 15 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | **+2,962** | 2.5% | 123,237 | Agent skills that give coding agents taste: art direction, reference … |
-| 16 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+2,949** | 1.9% | 155,119 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
-| 17 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **+2,896** | 29.3% | 12,779 | Local video editor for coding agents: 42 FFmpeg tools with a machine-… |
-| 18 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | **+2,687** | 4.4% | 64,391 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
-| 19 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+2,683** | 2.7% | 101,566 | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
-| 20 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | **+2,299** | 33.6% | 9,148 | The AI-native engine for teams and their agents. Multi-harness, multi… |
-| 21 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | **+2,234** | 8.3% | 29,173 | Open-source Grok Bot alternative with a virtual machine that bots can… |
-| 22 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | **+2,216** | 1.9% | 118,280 | The open-source app everyone uses to manage agents at work |
-| 23 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | **+2,037** | 1.9% | 107,146 | 🕷️ The BEST Web Scraping framework that handles everything from a si… |
-| 24 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,931** | 1.7% | 116,007 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
-| 25 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | **+1,890** | 2.4% | 81,283 | AI turns documents or topics into real, native PowerPoint decks—with … |
-| 26 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **+1,863** | 2.3% | 84,367 | World's first open-source, agentic video production system. 12 produc… |
-| 27 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | **+1,831** | 8.2% | 24,084 | Open-source plugin for designing and reviewing software with agents |
-| 28 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | **+1,641** | 3.1% | 55,138 | Teach your agent to use Obsidian and open formats including Markdown,… |
-| 29 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | **+1,632** | 2.2% | 75,404 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-… |
-| 30 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | **+1,604** | 1.0% | 158,093 | A cross-platform desktop All-in-One assistant for Claude Code, Codex,… |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+15,415** | 10.6% | 161,358 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 2 | [morluto/rea](https://github.com/morluto/rea) | **+7,958** | 1.6% | 491,736 | Reverse engineer anything, Reimagine everything. RE anything from app… |
+| 3 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | **+7,565** | 29.0% | 33,630 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-a… |
+| 4 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | **+7,242** | 8.6% | 91,536 | The best way to control Claude Code, Codex and more from any computer… |
+| 5 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+5,020** | 14.4% | 39,807 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+4,693** | 1.5% | 317,866 | The agent harness performance optimization system. Skills, instincts,… |
+| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+4,510** | 2.1% | 217,702 | Firecrawl is the knowledge infrastructure to make your agents smarter… |
+| 8 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+4,476** | 4.9% | 95,425 | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
+| 9 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **+4,457** | 2.2% | 206,147 | Makes your AI agent think like the laziest senior dev in the room. Th… |
+| 10 | [thesysdev/openui](https://github.com/thesysdev/openui) | **+4,097** | 26.3% | 19,697 | The Open Standard for Generative UI |
+| 11 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+3,900** | 4.2% | 96,810 | Open-source AI video editor: edit your own footage, or create and rem… |
+| 12 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | **+3,869** | 20.4% | 22,803 | AutoClip｜The open-source OpusClip alternative — local-first AI clippi… |
+| 13 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | **+3,535** | 15.4% | 26,492 | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
+| 14 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | **+3,275** | 2.7% | 126,512 | Agent skills that give coding agents taste: art direction, reference … |
+| 15 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+3,156** | 3.1% | 104,722 | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
+| 16 | [yetone/magpie](https://github.com/yetone/magpie) | **+2,968** | 6.8% | 46,393 | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Pl… |
+| 17 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+2,815** | 1.8% | 157,934 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
+| 18 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **+2,745** | 0.9% | 291,709 | DeepSeek Harness: Everything is a Plugin. |
+| 19 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | **+2,361** | 10.4% | 25,172 | AI search engine and MCP server for bots and agents. One Rust binary … |
+| 20 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **+2,050** | 16.0% | 14,829 | Local video editor for coding agents: 41 FFmpeg tools with a machine-… |
+| 21 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | **+1,921** | 6.6% | 31,094 | Open-source Grok Bot alternative with a virtual machine that bots can… |
+| 22 | [Infisical/infisical](https://github.com/Infisical/infisical) | **+1,835** | 5.9% | 32,739 | Infisical is the open-source platform for securing secrets, certifica… |
+| 23 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | **+1,832** | 7.8% | 25,464 | AI video skill for Claude Code & Codex — cinematic, editable product … |
+| 24 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | **+1,777** | 1.5% | 120,057 | The open-source app everyone uses to manage agents at work |
+| 25 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | **+1,764** | 3.2% | 56,902 | Teach your agent to use Obsidian and open formats including Markdown,… |
+| 26 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+1,748** | 0.7% | 268,843 | The agent that grows with you |
+| 27 | [jub0t/Concat](https://github.com/jub0t/Concat) | **+1,723** | 7.4% | 25,129 | The open-source CapCut alternative. |
+| 28 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+1,710** | 1.5% | 117,717 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
+| 29 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) | **+1,658** | 59.2% | 4,460 | Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Deskt… |
+| 30 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | **+1,657** | 2.6% | 66,048 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
 
 ### 直近1ヶ月の star 増加ランキング
 
-比較対象: `2026-11-02` の記録（実際の間隔 28 日）
+比較対象: `2026-11-09` の記録（実際の間隔 28 日）
 
 | # | リポジトリ | 増加 | 増加率 | 現在の★ | 説明 |
 |---:|---|---:|---:|---:|---|
-| 1 | [morluto/rea](https://github.com/morluto/rea) | **+64,174** | 15.3% | 483,778 | Reverse engineer anything with agents, from app behavior down to nati… |
-| 2 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+34,849** | 62.1% | 90,949 | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | **+33,168** | 29.4% | 145,943 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+29,798** | 597.3% | 34,787 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 5 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **+20,325** | 7.6% | 288,964 | DeepSeek Harness: Everything is a Plugin. |
-| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **+19,409** | 10.6% | 201,690 | Makes your AI agent think like the laziest senior dev in the room. Th… |
-| 7 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+18,237** | 6.2% | 313,173 | The agent harness performance optimization system. Skills, instincts,… |
-| 8 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+15,674** | 20.3% | 92,910 | Open-source AI video editor: edit your own footage, or create and rem… |
-| 9 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+15,457** | 7.8% | 213,192 | Knowledge infrastructure to make your agents smarter. Search, scrape … |
-| 10 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | **+15,248** | 16.6% | 107,146 | 🕷️ The BEST Web Scraping framework that handles everything from a si… |
-| 11 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | **+15,237** | 14.1% | 123,237 | Agent skills that give coding agents taste: art direction, reference … |
-| 12 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | **+14,882** | 161.7% | 24,084 | Open-source plugin for designing and reviewing software with agents |
-| 13 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+14,455** | 10.3% | 155,119 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
-| 14 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | **+11,052** | 10.1% | 120,717 | Persistent Context Across Sessions for Every Agent –  Captures everyt… |
-| 15 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | **+10,536** | 19.6% | 64,391 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
-| 16 | [jub0t/Concat](https://github.com/jub0t/Concat) | **+9,787** | 71.9% | 23,406 | The open-source CapCut alternative. |
-| 17 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+9,095** | 9.8% | 101,566 | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
-| 18 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | **+9,055** | 12.5% | 81,283 | AI turns documents or topics into real, native PowerPoint decks—with … |
-| 19 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | **+9,017** | 90.9% | 18,934 | AutoClip｜The open-source OpusClip alternative — local-first AI clippi… |
-| 20 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | **+8,904** | 27.3% | 41,468 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workf… |
-| 21 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **+8,475** | 196.9% | 12,779 | Local video editor for coding agents: 42 FFmpeg tools with a machine-… |
-| 22 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | **+8,292** | 7.5% | 118,280 | The open-source app everyone uses to manage agents at work |
-| 23 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+8,275** | 7.7% | 116,007 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
-| 24 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | **+8,000** | 11.9% | 75,404 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-… |
-| 25 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | **+7,552** | 9.0% | 91,235 | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (… |
-| 26 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+7,519** | 2.9% | 267,095 | The agent that grows with you |
-| 27 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | **+7,099** | 4.7% | 158,093 | A cross-platform desktop All-in-One assistant for Claude Code, Codex,… |
-| 28 | [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | **+6,392** | 11.1% | 64,182 | Hindsight: Agent Memory That Learns |
-| 29 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | **+6,255** | 7.9% | 85,594 | Open-source AI job search agent and job finder: scan job boards, scor… |
-| 30 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | **+6,185** | 13.0% | 53,580 | the runtime your coding agents live on |
+| 1 | [morluto/rea](https://github.com/morluto/rea) | **+47,305** | 10.6% | 491,736 | Reverse engineer anything, Reimagine everything. RE anything from app… |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | **+41,833** | 35.0% | 161,358 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 3 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | **+28,990** | 43.6% | 95,425 | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 … |
+| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | **+23,275** | 140.8% | 39,807 | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 5 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **+19,114** | 10.2% | 206,147 | Makes your AI agent think like the laziest senior dev in the room. Th… |
+| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+18,072** | 6.0% | 317,866 | The agent harness performance optimization system. Skills, instincts,… |
+| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+17,823** | 8.9% | 217,702 | Firecrawl is the knowledge infrastructure to make your agents smarter… |
+| 8 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+15,590** | 19.2% | 96,810 | Open-source AI video editor: edit your own footage, or create and rem… |
+| 9 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **+14,964** | 5.4% | 291,709 | DeepSeek Harness: Everything is a Plugin. |
+| 10 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | **+14,379** | 12.8% | 126,512 | Agent skills that give coding agents taste: art direction, reference … |
+| 11 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+13,334** | 9.2% | 157,934 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
+| 12 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | **+12,658** | 124.8% | 22,803 | AutoClip｜The open-source OpusClip alternative — local-first AI clippi… |
+| 13 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | **+10,151** | 65.7% | 25,592 | Open-source plugin for designing and reviewing software with agents |
+| 14 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | **+9,992** | 206.6% | 14,829 | Local video editor for coding agents: 41 FFmpeg tools with a machine-… |
+| 15 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | **+9,917** | 10.5% | 104,722 | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
+| 16 | [jub0t/Concat](https://github.com/jub0t/Concat) | **+9,245** | 58.2% | 25,129 | The open-source CapCut alternative. |
+| 17 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | **+8,879** | 15.5% | 66,048 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
+| 18 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | **+8,534** | 43.1% | 28,351 | Computer use CLI for AI agents |
+| 19 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | **+8,318** | 8.3% | 108,346 | 🕷️ The BEST Web Scraping framework that handles everything from a si… |
+| 20 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | **+8,170** | 12.0% | 76,498 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-… |
+| 21 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | **+7,891** | 10.5% | 82,882 | AI turns documents or topics into real, native PowerPoint decks—with … |
+| 22 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | **+7,662** | 6.8% | 120,057 | The open-source app everyone uses to manage agents at work |
+| 23 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+7,349** | 6.7% | 117,717 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
+| 24 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | **+7,235** | 9.2% | 85,995 | World's first open-source, agentic video production system. 12 produc… |
+| 25 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | **+7,049** | 6.1% | 122,059 | Persistent Context Across Sessions for Every Agent –  Captures everyt… |
+| 26 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+7,012** | 2.7% | 268,843 | The agent that grows with you |
+| 27 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | **+6,915** | 8.1% | 92,676 | ~11.8B free tokens a month. 423 providers, 66 with free access. 284 f… |
+| 28 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | **+6,848** | 69.1% | 16,764 | The workspace to stay in the loop and on top of agents - shape, decid… |
+| 29 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | **+6,728** | 4.4% | 159,580 | A cross-platform desktop All-in-One assistant for Claude Code, Codex,… |
+| 30 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | **+6,555** | 35.2% | 25,172 | AI search engine and MCP server for bots and agents. One Rust binary … |
 
 ### 直近3ヶ月の star 増加ランキング
 
-比較対象: `2026-08-31` の記録（実際の間隔 91 日）
+比較対象: `2026-09-07` の記録（実際の間隔 91 日）
 
 | # | リポジトリ | 増加 | 増加率 | 現在の★ | 説明 |
 |---:|---|---:|---:|---:|---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+88,330** | 153.3% | 145,943 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **+84,238** | 71.7% | 201,690 | Makes your AI agent think like the laziest senior dev in the room. Th… |
-| 3 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **+83,836** | 40.9% | 288,964 | DeepSeek Harness: Everything is a Plugin. |
-| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+68,375** | 27.9% | 313,173 | The agent harness performance optimization system. Skills, instincts,… |
-| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+49,698** | 115.0% | 92,910 | Open-source AI video editor: edit your own footage, or create and rem… |
-| 6 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+42,395** | 37.6% | 155,119 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
-| 7 | [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | **+42,285** | 193.1% | 64,182 | Hindsight: Agent Memory That Learns |
-| 8 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+39,166** | 51.0% | 116,007 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
-| 9 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+38,664** | 22.2% | 213,192 | Knowledge infrastructure to make your agents smarter. Search, scrape … |
-| 10 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | **+30,841** | 61.1% | 81,283 | AI turns documents or topics into real, native PowerPoint decks—with … |
-| 11 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | **+29,833** | 58.1% | 81,192 | Learn AI Engineering! Learn it. Build it. Ship it for others. |
-| 12 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | **+29,738** | 38.4% | 107,146 | 🕷️ The BEST Web Scraping framework that handles everything from a si… |
-| 13 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+28,522** | 12.0% | 267,095 | The agent that grows with you |
-| 14 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | **+28,037** | 30.3% | 120,717 | Persistent Context Across Sessions for Every Agent –  Captures everyt… |
-| 15 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | **+27,826** | 21.4% | 158,093 | A cross-platform desktop All-in-One assistant for Claude Code, Codex,… |
-| 16 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | **+26,452** | 69.7% | 64,391 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
-| 17 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | **+19,837** | 58.8% | 53,580 | the runtime your coding agents live on |
-| 18 | [usestrix/strix](https://github.com/usestrix/strix) | **+18,765** | 31.5% | 78,315 | Open-source AI penetration testing tool to find and fix your app’s vu… |
-| 19 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | **+16,782** | 68.0% | 41,468 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workf… |
-| 20 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | **+16,602** | 38.0% | 60,325 | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 |
-| 21 | [t8y2/dbx](https://github.com/t8y2/dbx) | **+14,385** | 82.2% | 31,890 | 25 MB lightweight cross-platform database client for 100+ databases, … |
-| 22 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | **+14,348** | 70.8% | 34,609 | Free, local plugin that keeps tool output out of your coding agent's … |
-| 23 | [every-app/open-seo](https://github.com/every-app/open-seo) | **+14,021** | 91.7% | 29,308 | Open source alternative to Semrush and Ahrefs |
-| 24 | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | **+13,775** | 98.0% | 27,831 | Design physical products with AI |
-| 25 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | **+13,102** | 59.0% | 35,290 | Fully autonomous AI Agents system capable of performing complex penet… |
-| 26 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | **+13,074** | 36.7% | 48,713 | Official, Anthropic-managed directory of high quality Claude Code Plu… |
-| 27 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | **+13,047** | 19.2% | 81,174 | Compress tool outputs, logs, files, and RAG chunks before they reach … |
-| 28 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | **+12,905** | 84.1% | 28,244 | Security scanner for AI agent skills. Detect vulnerabilities, malicio… |
-| 29 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | **+12,802** | 18.3% | 82,677 | 🌊 The original agent harness. Deploy intelligent multi-player swarms… |
-| 30 | [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | **+11,981** | 82.3% | 26,530 | Harness engineering beginner tutorial, from 0 to 1 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | **+98,451** | 156.5% | 161,358 | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 2 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | **+77,482** | 36.2% | 291,709 | DeepSeek Harness: Everything is a Plugin. |
+| 3 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **+76,485** | 59.0% | 206,147 | Makes your AI agent think like the laziest senior dev in the room. Th… |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | **+66,252** | 26.3% | 317,866 | The agent harness performance optimization system. Skills, instincts,… |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | **+52,339** | 117.7% | 96,810 | Open-source AI video editor: edit your own footage, or create and rem… |
+| 6 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | **+42,537** | 36.9% | 157,934 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, int… |
+| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | **+40,377** | 22.8% | 217,702 | Firecrawl is the knowledge infrastructure to make your agents smarter… |
+| 8 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | **+39,249** | 50.0% | 117,717 | Give your AI agent eyes to see the entire internet. Read & search Twi… |
+| 9 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | **+30,355** | 57.8% | 82,882 | AI turns documents or topics into real, native PowerPoint decks—with … |
+| 10 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | **+29,533** | 37.5% | 108,346 | 🕷️ The BEST Web Scraping framework that handles everything from a si… |
+| 11 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | **+29,230** | 55.5% | 81,862 | Learn AI Engineering! Learn it. Build it. Ship it for others. |
+| 12 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | **+28,702** | 30.7% | 122,059 | Persistent Context Across Sessions for Every Agent –  Captures everyt… |
+| 13 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | **+28,172** | 21.4% | 159,580 | A cross-platform desktop All-in-One assistant for Claude Code, Codex,… |
+| 14 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | **+27,123** | 69.7% | 66,048 | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
+| 15 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | **+26,208** | 10.8% | 268,843 | The agent that grows with you |
+| 16 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | **+18,669** | 52.1% | 54,536 | the runtime your coding agents live on |
+| 17 | [usestrix/strix](https://github.com/usestrix/strix) | **+18,442** | 30.2% | 79,417 | Open-source AI penetration testing tool to find and fix your app’s vu… |
+| 18 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | **+17,534** | 70.6% | 42,384 | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workf… |
+| 19 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | **+16,619** | 23.6% | 86,963 | Open-source AI job search agent and job finder: scan job boards, scor… |
+| 20 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | **+15,969** | 35.5% | 60,955 | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 |
+| 21 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | **+14,459** | 70.5% | 34,959 | Free, local plugin that keeps tool output out of your coding agent's … |
+| 22 | [t8y2/dbx](https://github.com/t8y2/dbx) | **+14,432** | 79.5% | 32,582 | lightweight cross-platform database client for 100+ databases, includ… |
+| 23 | [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad) | **+13,722** | 94.5% | 28,239 | Design physical products with AI |
+| 24 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | **+13,370** | 59.6% | 35,814 | Fully autonomous AI Agents system capable of performing complex penet… |
+| 25 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | **+13,356** | 37.1% | 49,338 | Official, Anthropic-managed directory of high quality Claude Code Plu… |
+| 26 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | **+12,605** | 76.7% | 29,032 | Security scanner for AI agent skills. Detect vulnerabilities, malicio… |
+| 27 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | **+12,488** | 18.1% | 81,651 | Compress tool outputs, logs, files, and RAG chunks before they reach … |
+| 28 | [trycua/cua](https://github.com/trycua/cua) | **+12,457** | 55.9% | 34,734 | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, … |
+| 29 | [every-app/open-seo](https://github.com/every-app/open-seo) | **+12,386** | 70.6% | 29,927 | Open source alternative to Semrush and Ahrefs |
+| 30 | [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | **+12,074** | 81.1% | 26,958 | Harness engineering beginner tutorial, from 0 to 1 |
 
 ### 直近6ヶ月の star 増加ランキング
 
-> ⏳ **データ蓄積中** — このランキングにはあと **約 31 日** 分の記録が必要です。
-> （現在の蓄積: 113 日分 / 必要: 約 144 日分）
+> ⏳ **データ蓄積中** — このランキングにはあと **約 24 日** 分の記録が必要です。
+> （現在の蓄積: 120 日分 / 必要: 約 144 日分）
 
 ### 直近1年の star 増加ランキング
 
-> ⏳ **データ蓄積中** — このランキングにはあと **約 179 日** 分の記録が必要です。
-> （現在の蓄積: 113 日分 / 必要: 約 292 日分）
+> ⏳ **データ蓄積中** — このランキングにはあと **約 172 日** 分の記録が必要です。
+> （現在の蓄積: 120 日分 / 必要: 約 292 日分）
 
 ---
 
@@ -301,114 +302,103 @@
 
 ### Hacker News
 
-**🆕 新着 24 件**
+**🆕 新着 27 件**
 
 | # | タイトル | スコア | 日付 |
 |---:|---|---:|---|
-| 1 | [LLM agents work for their parent companies, not for you](https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/) | 1,034pt | 2026-11-24 |
-| 2 | [Does Task Framing Change How Claude Code Works? A Preliminary Stu…](https://xinyadu.github.io/blog/claude-code-sabotage.html) | 989pt | 2026-11-28 |
-| 3 | [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) | 819pt | 2026-11-27 |
-| 4 | [Much shorter version of GRH Lean verification from Anthropic](https://github.com/lsernau/grh-lean) | 570pt | 2026-11-25 |
-| 5 | [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) | 546pt | 2026-11-25 |
-| 6 | [OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% …](https://twitter.com/thsottiaux/status/2125784147889393806) | 516pt | 2026-11-26 |
-| 7 | [Ask HN: Anthropic is accusing my company of distilling. How can I…](https://news.ycombinator.com/item?id=50630809) | 479pt | 2026-11-24 |
-| 8 | [GPT-6.2 Astra is the first model to beat Googlers' code golf reco…](https://bjin.github.io/go-codegolf-benchmark/#leaderboard) | 468pt | 2026-11-22 |
-| 9 | [Anthropic breaks below $83 IPO price](https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading) | 435pt | 2026-11-24 |
-| 10 | [Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can…](https://techstackups.com/articles/google-workspace-ai-agents-mcp/) | 426pt | 2026-11-26 |
-| 11 | [Anthropic has made a major breakthrough in theoretical cryptanaly…](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 392pt | 2026-11-29 |
-| 12 | [OpenAI may be in cost control mode](https://micjm.com/blog/openai-is-in-cost-control-mode/) | 359pt | 2026-11-26 |
-| 13 | [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) | 358pt | 2026-11-24 |
-| 14 | [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 …](https://malspark.com/blog/malicious-gguf-models-hugging-face/) | 320pt | 2026-11-28 |
-| 15 | [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 305pt | 2026-11-29 |
+| 1 | [Joint statement from Anthropic and OpenAI on recent advances in c…](https://www.anthropic.com/news/joint-statement-cryptography) | 1,227pt | 2026-12-05 |
+| 2 | [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) | 1,125pt | 2026-11-30 |
+| 3 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 901pt | 2026-12-06 |
+| 4 | [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) | 884pt | 2026-12-02 |
+| 5 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | 813pt | 2026-12-05 |
+| 6 | [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) | 813pt | 2026-11-30 |
+| 7 | [Cryptanalytic result from Anthropic: paper title leaked](https://scottaaronson.blog/?p=10405) | 564pt | 2026-11-30 |
+| 8 | [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) | 536pt | 2026-11-30 |
+| 9 | [Anthropic suspended us in the busiest week of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) | 511pt | 2026-12-01 |
+| 10 | [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of …](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) | 464pt | 2026-12-01 |
+| 11 | [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) | 408pt | 2026-12-04 |
+| 12 | [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) | 402pt | 2026-12-05 |
+| 13 | [OpenAI Is Struggling to Raise Capital: "Air has come out of the b…](https://futurism.com/artificial-intelligence/openai-financial-trouble) | 372pt | 2026-12-04 |
+| 14 | [OpenAI's CFO reveals "$3B ad run rate" was annualized off one day](https://twitter.com/ns123abc/status/2128911006709457268) | 344pt | 2026-12-06 |
+| 15 | [Claude now burns your own tokens preparing bug reports for Anthro…](https://twitter.com/game00dev/status/2129709935953076495) | 333pt | 2026-12-06 |
 
-**📈 前回から伸びたもの 2 件**
+**📈 前回から伸びたもの 3 件**
 
 | # | タイトル | 現在 | 増加 |
 |---:|---|---:|---:|
-| 1 | [87% of the Anthropic power will come from gas and 11% from coal i…](https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/) | 1,044pt | **+100** |
-| 2 | [Show HN: I built a game where you are an LLM's subagent](https://github.com/gulivan/worker755) | 363pt | **+59** |
+| 1 | [Anthropic has made a major breakthrough in theoretical cryptanaly…](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 650pt | **+258** |
+| 2 | [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 535pt | **+230** |
+| 3 | [MIT cryptography workshop had a panel on "Understanding the Anthr…](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) | 291pt | **+4** |
 
 **総合トップ 15 件**（前回も掲載されたものには 🔁 が付きます）
 
 | # | タイトル | スコア | 状態 |
 |---:|---|---:|---|
-| 1 | [87% of the Anthropic power will come from gas and 11% from coal i…](https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/) | 1,044pt | 🔁 既出 |
-| 2 | [LLM agents work for their parent companies, not for you](https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/) | 1,034pt | 🆕 新着 |
-| 3 | [Does Task Framing Change How Claude Code Works? A Preliminary Stu…](https://xinyadu.github.io/blog/claude-code-sabotage.html) | 989pt | 🆕 新着 |
-| 4 | [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) | 819pt | 🆕 新着 |
-| 5 | [Much shorter version of GRH Lean verification from Anthropic](https://github.com/lsernau/grh-lean) | 570pt | 🆕 新着 |
-| 6 | [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) | 546pt | 🆕 新着 |
-| 7 | [OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% …](https://twitter.com/thsottiaux/status/2125784147889393806) | 516pt | 🆕 新着 |
-| 8 | [Ask HN: Anthropic is accusing my company of distilling. How can I…](https://news.ycombinator.com/item?id=50630809) | 479pt | 🆕 新着 |
-| 9 | [GPT-6.2 Astra is the first model to beat Googlers' code golf reco…](https://bjin.github.io/go-codegolf-benchmark/#leaderboard) | 468pt | 🆕 新着 |
-| 10 | [Anthropic breaks below $83 IPO price](https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading) | 435pt | 🆕 新着 |
-| 11 | [Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can…](https://techstackups.com/articles/google-workspace-ai-agents-mcp/) | 426pt | 🆕 新着 |
-| 12 | [Anthropic has made a major breakthrough in theoretical cryptanaly…](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 392pt | 🆕 新着 |
-| 13 | [Show HN: I built a game where you are an LLM's subagent](https://github.com/gulivan/worker755) | 363pt | 🔁 既出 |
-| 14 | [OpenAI may be in cost control mode](https://micjm.com/blog/openai-is-in-cost-control-mode/) | 359pt | 🆕 新着 |
-| 15 | [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) | 358pt | 🆕 新着 |
+| 1 | [Joint statement from Anthropic and OpenAI on recent advances in c…](https://www.anthropic.com/news/joint-statement-cryptography) | 1,227pt | 🆕 新着 |
+| 2 | [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) | 1,125pt | 🆕 新着 |
+| 3 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 901pt | 🆕 新着 |
+| 4 | [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) | 884pt | 🆕 新着 |
+| 5 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) | 813pt | 🆕 新着 |
+| 6 | [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) | 813pt | 🆕 新着 |
+| 7 | [Anthropic has made a major breakthrough in theoretical cryptanaly…](https://twitter.com/AndrewCurran_/status/2127127873802911864) | 650pt | 🔁 既出 |
+| 8 | [Cryptanalytic result from Anthropic: paper title leaked](https://scottaaronson.blog/?p=10405) | 564pt | 🆕 新着 |
+| 9 | [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) | 536pt | 🆕 新着 |
+| 10 | [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 535pt | 🔁 既出 |
+| 11 | [Anthropic suspended us in the busiest week of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) | 511pt | 🆕 新着 |
+| 12 | [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of …](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) | 464pt | 🆕 新着 |
+| 13 | [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) | 408pt | 🆕 新着 |
+| 14 | [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) | 402pt | 🆕 新着 |
+| 15 | [OpenAI Is Struggling to Raise Capital: "Air has come out of the b…](https://futurism.com/artificial-intelligence/openai-financial-trouble) | 372pt | 🆕 新着 |
 
 ### Hugging Face
 
-**🆕 新着 45 件**
+**🆕 新着 55 件**
 
 | # | タイトル | スコア | 日付 |
 |---:|---|---:|---|
-| 1 | [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | 894like | 2026-11-24 |
-| 2 | [baidu/ERNIE-5.5-Flash-Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) | 474like | 2026-11-23 |
-| 3 | [sand-ai/MAGI-2-preview](https://huggingface.co/sand-ai/MAGI-2-preview) | 465like | 2026-08-03 |
-| 4 | [llamaindex/OCRia-nano-1](https://huggingface.co/llamaindex/OCRia-nano-1) | 464like | 2026-11-03 |
-| 5 | [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) | 454like | 2026-09-24 |
-| 6 | [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) | 433like | 2026-11-26 |
-| 7 | [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | 432like | 2026-11-24 |
-| 8 | [orcarouter/Inkling-2-Mini-abliterated-GGUF](https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF) | 423like | 2026-11-23 |
-| 9 | [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) | 391like | 2026-11-21 |
-| 10 | [inclusionAI/Ling-3.2-air](https://huggingface.co/inclusionAI/Ling-3.2-air) | 371like | 2026-11-23 |
-| 11 | [nari-labs/Qwen3.8-27B-NariQ-GGUF](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF) | 323like | 2026-11-20 |
-| 12 | [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | 294like | 2026-11-25 |
-| 13 | [KRAFTON/Raon-1-mini](https://huggingface.co/KRAFTON/Raon-1-mini) | 260like | 2026-11-24 |
-| 14 | [Aleph-Alpha/Kolibri-1.1](https://huggingface.co/Aleph-Alpha/Kolibri-1.1) | 254like | 2026-11-20 |
-| 15 | [ai-sage/GigaAM-v4](https://huggingface.co/ai-sage/GigaAM-v4) | 97like | 2026-11-26 |
+| 1 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 6,006like | 2026-12-03 |
+| 2 | [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | 2,580like | 2026-11-25 |
+| 3 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | 2,573like | 2026-11-23 |
+| 4 | [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | 2,226like | 2026-12-03 |
+| 5 | [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | 1,193like | 2026-12-04 |
+| 6 | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | 921like | 2026-11-18 |
+| 7 | [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) | 781like | 2026-12-04 |
+| 8 | [mistralai/Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 752like | 2026-11-18 |
+| 9 | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | 729like | 2026-11-23 |
+| 10 | [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) | 669like | 2026-09-27 |
+| 11 | [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | 650like | 2026-12-05 |
+| 12 | [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | 598like | 2026-12-03 |
+| 13 | [poseljacob/Inkling-2-Mini-tweet-v5](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5) | 583like | 2026-11-30 |
+| 14 | [PaddlePaddle/PaddleOCR-VL-1.8](https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8) | 533like | 2026-08-31 |
+| 15 | [LumineResearch/Lumine2](https://huggingface.co/LumineResearch/Lumine2) | 517like | 2026-12-02 |
 
-**📈 前回から伸びたもの 15 件**
+**📈 前回から伸びたもの 3 件**
 
 | # | タイトル | 現在 | 増加 |
 |---:|---|---:|---:|
-| 1 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 6,804like | **+1,681** |
-| 2 | [facebook/sam3](https://huggingface.co/facebook/sam3) | 8,539like | **+1,273** |
-| 3 | [black-forest-labs/flux-3-image-klein-comfy](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) | 4,931like | **+1,174** |
-| 4 | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | 22,083like | **+1,131** |
-| 5 | [apple/DepthPro2](https://huggingface.co/apple/DepthPro2) | 1,432like | **+1,066** |
-| 6 | [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | 6,936like | **+1,010** |
-| 7 | [DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncen…](https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF) | 4,549like | **+969** |
-| 8 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 13,998like | **+904** |
-| 9 | [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | 1,760like | **+825** |
-| 10 | [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | 1,532like | **+723** |
-| 11 | [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) | 1,173like | **+642** |
-| 12 | [facebook/sam-3d-body-dinov3](https://huggingface.co/facebook/sam-3d-body-dinov3) | 2,317like | **+577** |
-| 13 | [inworld/voice-isolator](https://huggingface.co/inworld/voice-isolator) | 1,089like | **+433** |
-| 14 | [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) | 1,146like | **+328** |
-| 15 | [higurashi-ai/Haru-4B](https://huggingface.co/higurashi-ai/Haru-4B) | 1,223like | **+318** |
+| 1 | [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | 1,186like | **+754** |
+| 2 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 14,528like | **+530** |
+| 3 | [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | 1,366like | **+472** |
 
 **総合トップ 15 件**（前回も掲載されたものには 🔁 が付きます）
 
 | # | タイトル | スコア | 状態 |
 |---:|---|---:|---|
-| 1 | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | 22,083like | 🔁 既出 |
-| 2 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 13,998like | 🔁 既出 |
-| 3 | [facebook/sam3](https://huggingface.co/facebook/sam3) | 8,539like | 🔁 既出 |
-| 4 | [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) | 6,936like | 🔁 既出 |
-| 5 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 6,804like | 🔁 既出 |
-| 6 | [black-forest-labs/flux-3-image-klein-comfy](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) | 4,931like | 🔁 既出 |
-| 7 | [DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncen…](https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF) | 4,549like | 🔁 既出 |
-| 8 | [facebook/sam-3d-body-dinov3](https://huggingface.co/facebook/sam-3d-body-dinov3) | 2,317like | 🔁 既出 |
-| 9 | [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | 1,760like | 🔁 既出 |
-| 10 | [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | 1,532like | 🔁 既出 |
-| 11 | [apple/DepthPro2](https://huggingface.co/apple/DepthPro2) | 1,432like | 🔁 既出 |
-| 12 | [higurashi-ai/Haru-4B](https://huggingface.co/higurashi-ai/Haru-4B) | 1,223like | 🔁 既出 |
-| 13 | [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) | 1,173like | 🔁 既出 |
-| 14 | [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) | 1,146like | 🔁 既出 |
-| 15 | [inworld/voice-isolator](https://huggingface.co/inworld/voice-isolator) | 1,089like | 🔁 既出 |
+| 1 | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | 21,117like | 🔁 既出 |
+| 2 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | 14,528like | 🔁 既出 |
+| 3 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 6,006like | 🆕 新着 |
+| 4 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | 4,064like | 🔁 既出 |
+| 5 | [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | 2,580like | 🆕 新着 |
+| 6 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | 2,573like | 🆕 新着 |
+| 7 | [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | 2,226like | 🆕 新着 |
+| 8 | [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | 1,366like | 🔁 既出 |
+| 9 | [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | 1,193like | 🆕 新着 |
+| 10 | [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | 1,186like | 🔁 既出 |
+| 11 | [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | 921like | 🆕 新着 |
+| 12 | [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) | 781like | 🆕 新着 |
+| 13 | [mistralai/Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | 752like | 🆕 新着 |
+| 14 | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | 729like | 🆕 新着 |
+| 15 | [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) | 669like | 🆕 新着 |
 
 ### arXiv（論文）
 
@@ -416,63 +406,63 @@
 
 | # | タイトル | スコア | 日付 |
 |---:|---|---:|---|
-| 1 | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task …](http://arxiv.org/abs/2611.37957v1) | — | 2026-11-27 |
-| 2 | [Grounded in Imagination: Belief-Guided Embodied Task Planning in …](http://arxiv.org/abs/2611.37955v1) | — | 2026-11-27 |
-| 3 | [Local Matters: Calibration Requirements in Online Conformal Forec…](http://arxiv.org/abs/2611.37953v1) | — | 2026-11-27 |
-| 4 | [Native Position Reindexing for Sparse Attention](http://arxiv.org/abs/2611.37952v1) | — | 2026-11-27 |
-| 5 | [CogACT2: Pretraining Simple Vision-Language-Action Models for Str…](http://arxiv.org/abs/2611.37948v1) | — | 2026-11-27 |
-| 6 | [PocketRL: Training a 7B Language Model with Reinforcement Learnin…](http://arxiv.org/abs/2611.37942v1) | — | 2026-11-27 |
-| 7 | [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Co…](http://arxiv.org/abs/2611.37941v1) | — | 2026-11-27 |
-| 8 | [Bench the Weights: Can AI Agents Debug Neural Networks?](http://arxiv.org/abs/2611.37936v1) | — | 2026-11-27 |
-| 9 | [A Quantum Duality for Grokking Transformers](http://arxiv.org/abs/2611.37934v1) | — | 2026-11-27 |
-| 10 | [Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a …](http://arxiv.org/abs/2611.37929v1) | — | 2026-11-27 |
-| 11 | [Training with Honeypots: Reshaping How LLMs Fail Under Adversaria…](http://arxiv.org/abs/2611.37917v1) | — | 2026-11-27 |
-| 12 | [A Proactive Longitudinal Clinical Agent for ICU Monitoring](http://arxiv.org/abs/2611.37906v1) | — | 2026-11-27 |
-| 13 | [Neurosymbolic disaster assessment from satellite imagery](http://arxiv.org/abs/2611.37905v1) | — | 2026-11-27 |
-| 14 | [Puns Lost in Translation: A Location-Based Measure and Benchmark …](http://arxiv.org/abs/2611.37881v1) | — | 2026-11-27 |
-| 15 | [Parvulus: A 10M-Scale World Action Model for Robot Manipulation](http://arxiv.org/abs/2611.37870v1) | — | 2026-11-27 |
+| 1 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1) | — | 2026-12-04 |
+| 2 | [PANAME: An Open-Source Library for Evaluating the Privacy of AI M…](http://arxiv.org/abs/2612.07943v1) | — | 2026-12-04 |
+| 3 | [Denoising Predictive Coding: End-to-End Generative World Models](http://arxiv.org/abs/2612.07941v1) | — | 2026-12-04 |
+| 4 | [The Representation-Performance Gap: Evaluating Adaptive Internal …](http://arxiv.org/abs/2612.07937v1) | — | 2026-12-04 |
+| 5 | [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimi…](http://arxiv.org/abs/2612.07926v1) | — | 2026-12-04 |
+| 6 | [Formatting Instructions For Workshop on Neural Network Artifacts …](http://arxiv.org/abs/2612.07921v1) | — | 2026-12-04 |
+| 7 | [AI Agents Can Self-Govern](http://arxiv.org/abs/2612.07908v1) | — | 2026-12-04 |
+| 8 | [Sparse Autoencoder Features Causally Influence Active-Site Token …](http://arxiv.org/abs/2612.07896v1) | — | 2026-12-04 |
+| 9 | [Context-Aware Generative Imputation for Robust Multimodal Learnin…](http://arxiv.org/abs/2612.07894v1) | — | 2026-12-04 |
+| 10 | [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](http://arxiv.org/abs/2612.07885v1) | — | 2026-12-04 |
+| 11 | [General-purpose language models predict variant effects across mo…](http://arxiv.org/abs/2612.07874v1) | — | 2026-12-04 |
+| 12 | [PathoVERA: Learning and Using Visual Evidence for Generalizable P…](http://arxiv.org/abs/2612.07869v1) | — | 2026-12-04 |
+| 13 | [gender-predict: An open, offline tool for inferring gender from f…](http://arxiv.org/abs/2612.07866v1) | — | 2026-12-04 |
+| 14 | [LLMs for Reliable and Robust Emotion Annotations in Financial Cor…](http://arxiv.org/abs/2612.07863v1) | — | 2026-12-04 |
+| 15 | [Evaluating AI Large Language Models for Multimodal Sentiment Anal…](http://arxiv.org/abs/2612.07862v1) | — | 2026-12-04 |
 
 ### Zenn（日本語）
 
-**🆕 新着 66 件**
+**🆕 新着 63 件**
 
 | # | タイトル | スコア | 日付 |
 |---:|---|---:|---|
-| 1 | [ルールを増やすな、検証を自動化しろ](https://zenn.dev/karamage/articles/506ee10c5fdc59) | 142♥ | 2026-11-28 |
-| 2 | [Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った](https://zenn.dev/nexta_/articles/a3ff76a9f98f1c) | 116♥ | 2026-11-24 |
-| 3 | [なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方](https://zenn.dev/mediaforce/articles/27df1f22a00546) | 63♥ | 2026-11-25 |
-| 4 | [作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け](https://zenn.dev/nextbeat/articles/b0ccca979da06b) | 58♥ | 2026-11-26 |
-| 5 | [Claude Code の /ship を図解する](https://zenn.dev/peoplex_blog/articles/claude-code-ship) | 47♥ | 2026-11-24 |
-| 6 | [古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる](https://zenn.dev/miraizuk/articles/ae8db2bc3ff561) | 23♥ | 2026-11-28 |
-| 7 | [Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった](https://zenn.dev/nexta_/articles/3ed734d642d1a7) | 20♥ | 2026-11-30 |
-| 8 | [Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする](https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check) | 19♥ | 2026-11-28 |
-| 9 | [禁止しても止まらないClaudeの「欲」を飼いならしてみる](https://zenn.dev/rescuenow/articles/9d1e89a941f4f1) | 18♥ | 2026-11-27 |
-| 10 | [AI 時代のオンボーディング](https://zenn.dev/dress_code/articles/c2daa990d4a52f) | 14♥ | 2026-11-30 |
-| 11 | [はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用](https://zenn.dev/nextbeat/articles/6c41f470a0bfc5) | 14♥ | 2026-11-30 |
-| 12 | [AIのレバレッジはカスタマーフロントから設計する](https://zenn.dev/knowledge_graph/articles/ai-leverage-customer-front) | 5♥ | 2026-11-27 |
-| 13 | [AI にデータを丸ごと読ませてない？](https://zenn.dev/motimotinotch/articles/afa2b7300c7680) | 3♥ | 2026-11-29 |
-| 14 | [一度踏んだ地雷を Claude Code に二度と踏ませない ── Hook・スキル・メモリの使い分け](https://zenn.dev/aria3/articles/claude-code-landmine-hook-skill-memory) | 3♥ | 2026-11-28 |
-| 15 | [AI時代にテスト設計を学び直す #3 頼み方を工夫したら、AIは観点をどこまで拾えるようになるか](https://zenn.dev/a_maru/articles/1005a2c3f41c39) | 3♥ | 2026-11-27 |
+| 1 | [コーディングエージェントのハーネスは自作せよ（このように）](https://zenn.dev/finatext/articles/5f8e8dc8a4bc41) | 250♥ | 2026-12-04 |
+| 2 | [PRレビューのダブルミートプロキシ問題](https://zenn.dev/karamage/articles/9448158b5e898f) | 90♥ | 2026-12-05 |
+| 3 | [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) | 75♥ | 2026-12-02 |
+| 4 | [Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) | 60♥ | 2026-12-03 |
+| 5 | [Claude Code のサブスクリプションで e2e を動かす](https://zenn.dev/ubie_dev/articles/ec5badae9082af) | 49♥ | 2026-12-05 |
+| 6 | [フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計](https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design) | 36♥ | 2026-12-04 |
+| 7 | [機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方](https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in) | 33♥ | 2026-12-03 |
+| 8 | [「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える](https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64) | 27♥ | 2026-12-07 |
+| 9 | [仕様書を、AI が読める形にした：取得・整形・振り分けの設計](https://zenn.dev/mediba/articles/8ac621d40b67da) | 19♥ | 2026-12-06 |
+| 10 | [Verificationだけでなく、AIが間違える前提で信頼性を設計するAI Reliabilityの方がしっくりくる](https://zenn.dev/r_kaga/articles/722e2756e9229c) | 18♥ | 2026-12-05 |
+| 11 | [自分で作ったものをやめた話](https://zenn.dev/genda_jp/articles/35b17f3aa32b76) | 15♥ | 2026-12-05 |
+| 12 | [脆弱性検知ツール作ってみた](https://zenn.dev/wwwave/articles/25eedc6bb7a468) | 13♥ | 2026-12-05 |
+| 13 | [AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス](https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9) | 12♥ | 2026-12-06 |
+| 14 | [「何から作れば？」「出力が微妙…」業務AIづくりでつまずく2つの壁と越え方](https://zenn.dev/upgradetech/articles/b673814138afb0) | 12♥ | 2026-12-07 |
+| 15 | [自作サンドボックスをClaude Codeのサンドボックスと答え合わせした](https://zenn.dev/edash_tech_blog/articles/7d166af1e5f116) | 11♥ | 2026-12-06 |
 
 **総合トップ 15 件**（前回も掲載されたものには 🔁 が付きます）
 
 | # | タイトル | スコア | 状態 |
 |---:|---|---:|---|
-| 1 | [ルールを増やすな、検証を自動化しろ](https://zenn.dev/karamage/articles/506ee10c5fdc59) | 142♥ | 🆕 新着 |
-| 2 | [Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った](https://zenn.dev/nexta_/articles/a3ff76a9f98f1c) | 116♥ | 🆕 新着 |
-| 3 | [なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方](https://zenn.dev/mediaforce/articles/27df1f22a00546) | 63♥ | 🆕 新着 |
-| 4 | [作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け](https://zenn.dev/nextbeat/articles/b0ccca979da06b) | 58♥ | 🆕 新着 |
-| 5 | [Claude Code の /ship を図解する](https://zenn.dev/peoplex_blog/articles/claude-code-ship) | 47♥ | 🆕 新着 |
-| 6 | [古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる](https://zenn.dev/miraizuk/articles/ae8db2bc3ff561) | 23♥ | 🆕 新着 |
-| 7 | [Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった](https://zenn.dev/nexta_/articles/3ed734d642d1a7) | 20♥ | 🆕 新着 |
-| 8 | [Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする](https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check) | 19♥ | 🆕 新着 |
-| 9 | [禁止しても止まらないClaudeの「欲」を飼いならしてみる](https://zenn.dev/rescuenow/articles/9d1e89a941f4f1) | 18♥ | 🆕 新着 |
-| 10 | [AI 時代のオンボーディング](https://zenn.dev/dress_code/articles/c2daa990d4a52f) | 14♥ | 🆕 新着 |
-| 11 | [はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用](https://zenn.dev/nextbeat/articles/6c41f470a0bfc5) | 14♥ | 🆕 新着 |
-| 12 | [AIのレバレッジはカスタマーフロントから設計する](https://zenn.dev/knowledge_graph/articles/ai-leverage-customer-front) | 5♥ | 🆕 新着 |
-| 13 | [AI にデータを丸ごと読ませてない？](https://zenn.dev/motimotinotch/articles/afa2b7300c7680) | 3♥ | 🆕 新着 |
-| 14 | [一度踏んだ地雷を Claude Code に二度と踏ませない ── Hook・スキル・メモリの使い分け](https://zenn.dev/aria3/articles/claude-code-landmine-hook-skill-memory) | 3♥ | 🆕 新着 |
-| 15 | [AI時代にテスト設計を学び直す #3 頼み方を工夫したら、AIは観点をどこまで拾えるようになるか](https://zenn.dev/a_maru/articles/1005a2c3f41c39) | 3♥ | 🆕 新着 |
+| 1 | [コーディングエージェントのハーネスは自作せよ（このように）](https://zenn.dev/finatext/articles/5f8e8dc8a4bc41) | 250♥ | 🆕 新着 |
+| 2 | [PRレビューのダブルミートプロキシ問題](https://zenn.dev/karamage/articles/9448158b5e898f) | 90♥ | 🆕 新着 |
+| 3 | [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) | 75♥ | 🆕 新着 |
+| 4 | [Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1) | 60♥ | 🆕 新着 |
+| 5 | [Claude Code のサブスクリプションで e2e を動かす](https://zenn.dev/ubie_dev/articles/ec5badae9082af) | 49♥ | 🆕 新着 |
+| 6 | [フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計](https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design) | 36♥ | 🆕 新着 |
+| 7 | [機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方](https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in) | 33♥ | 🆕 新着 |
+| 8 | [「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える](https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64) | 27♥ | 🆕 新着 |
+| 9 | [仕様書を、AI が読める形にした：取得・整形・振り分けの設計](https://zenn.dev/mediba/articles/8ac621d40b67da) | 19♥ | 🆕 新着 |
+| 10 | [Verificationだけでなく、AIが間違える前提で信頼性を設計するAI Reliabilityの方がしっくりくる](https://zenn.dev/r_kaga/articles/722e2756e9229c) | 18♥ | 🆕 新着 |
+| 11 | [自分で作ったものをやめた話](https://zenn.dev/genda_jp/articles/35b17f3aa32b76) | 15♥ | 🆕 新着 |
+| 12 | [脆弱性検知ツール作ってみた](https://zenn.dev/wwwave/articles/25eedc6bb7a468) | 13♥ | 🆕 新着 |
+| 13 | [AIエージェントに大型機能を任せて、初回実装でチェックリスト一致率97.6%を出した開発プロセス](https://zenn.dev/hukusuke/articles/8ad9b1a07c64a9) | 12♥ | 🆕 新着 |
+| 14 | [「何から作れば？」「出力が微妙…」業務AIづくりでつまずく2つの壁と越え方](https://zenn.dev/upgradetech/articles/b673814138afb0) | 12♥ | 🆕 新着 |
+| 15 | [自作サンドボックスをClaude Codeのサンドボックスと答え合わせした](https://zenn.dev/edash_tech_blog/articles/7d166af1e5f116) | 11♥ | 🆕 新着 |
 
 ### Qiita（日本語）
 
@@ -480,41 +470,41 @@
 
 | # | タイトル | スコア | 日付 |
 |---:|---|---:|---|
-| 1 | [Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」](https://qiita.com/nuco_d/items/281e0383bf23d851890d) | 24LGTM | 2026-11-30 |
-| 2 | [初心者がダイエットアプリ作ってみた【個人開発】](https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2) | 23LGTM | 2026-11-28 |
-| 3 | [なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと](https://qiita.com/songchong/items/cf50402859f6d83f9024) | 11LGTM | 2026-11-30 |
-| 4 | [仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える](https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9) | 10LGTM | 2026-11-30 |
-| 5 | [AI $100〜プランでもらえるAPI有効活用できてる？](https://qiita.com/i-icc/items/7b00331186a86c5a6919) | 8LGTM | 2026-11-30 |
-| 6 | [【AGENTS.md】AIは古い指示を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に](https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da) | 7LGTM | 2026-11-28 |
-| 7 | [ClaudeCodeのOpus 5.5が英語で喋りだす問題、みのるんさんの「claude-code-japanese-guard」…](https://qiita.com/inoyu-qiita/items/e3469857e012a23ed8fb) | 7LGTM | 2026-11-27 |
-| 8 | [AIが書いたコード、どこから読む？ 画面の操作から処理を追う理由](https://qiita.com/kazutoyamaura/items/f8c86aa58d177fa00d3a) | 6LGTM | 2026-11-27 |
-| 9 | [語ることが制度を変える——「財源がない」論の解体から証拠に基づく政策立案へ : システム設計視点の行動経済学 (70)](https://qiita.com/maskot1977/items/bfc96908a978c32ee14d) | 5LGTM | 2026-11-30 |
-| 10 | [GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話](https://qiita.com/shu15511551/items/a71b5715cacb83fa055c) | 5LGTM | 2026-11-29 |
-| 11 | [Opus5.5が世界最高精度のQRコードスキャナーを作った【個人開発】](https://qiita.com/yangon/items/25584d343d0345b95dbb) | 3LGTM | 2026-11-30 |
-| 12 | [2026年11月29日 今日のQiitaトレンド記事をポッドキャストで聴こう！](https://qiita.com/ennagara128/items/439cd8e8637becfb34b9) | 3LGTM | 2026-11-29 |
-| 13 | [RAG問い合わせボットの改悪をCIで検知する評価スクリプトをPythonで作る](https://qiita.com/takumi_engineer/items/3a63d0e3944d8edd628f) | 3LGTM | 2026-11-30 |
-| 14 | [2026年11月28日 今日のQiitaトレンド記事をポッドキャストで聴こう！](https://qiita.com/ennagara128/items/92377b1fb5377fb7f933) | 3LGTM | 2026-11-28 |
-| 15 | [人が手書きした記事やカンファレンス・勉強会はオワコン老害なのか](https://qiita.com/yangon/items/934ba0dab5b8397b4d58) | 2LGTM | 2026-11-30 |
+| 1 | [[AI利用無し]【実務未経験からエンジニアになって3年】挑戦を続けて広がった視野とキャリアを語ってみた](https://qiita.com/taka_xin/items/4150bee6adb63f4564c8) | 17LGTM | 2026-12-07 |
+| 2 | [数学の未解決問題に挑戦してみた](https://qiita.com/Gingnose/items/c92358931e3bd5c69c48) | 11LGTM | 2026-12-07 |
+| 3 | [エンジニアになって、大学で学んだUI/UXを考え直した](https://qiita.com/lee-jiwon/items/9c05d4b32689ad56beb9) | 9LGTM | 2026-12-07 |
+| 4 | [話しかけるだけで、プリザンターのアプリが1分半でできた](https://qiita.com/Implem/items/ed87fb7d0c01142d6e83) | 9LGTM | 2026-12-06 |
+| 5 | [QAの漏れ、AI に知識を足して防いでいませんか？ 影響調査は設計書に、テストは AI に](https://qiita.com/ryucciarati/items/ab740438a64af4b19ba8) | 7LGTM | 2026-12-07 |
+| 6 | [「AI っぽくしないで」と頼むと、画面は本当に変わるのか](https://qiita.com/suwa_nobu/items/79c04e0ec3bb0b6a7ba9) | 7LGTM | 2026-12-07 |
+| 7 | [AIとLeanがあればあの頃できなかった計算の答えを導けるが…](https://qiita.com/inuverse44/items/d2b3351fcb3a0382f0ea) | 7LGTM | 2026-12-07 |
+| 8 | [AIはどうやって文章を作り、なぜ嘘をつくのか（数式なしで図で解説）](https://qiita.com/MURAMASA2470/items/8f8bdeb670843734fb14) | 5LGTM | 2026-12-07 |
+| 9 | [VS Code + Claude Code構成をやめてClaude一本にする](https://qiita.com/yu-imamura/items/46a0e3ea56dc755ead38) | 5LGTM | 2026-12-06 |
+| 10 | [【RIP】Qwen3.8FlashNextありがとう。安らかに眠れ。](https://qiita.com/tobisako/items/031f07181d94024e2235) | 5LGTM | 2026-12-05 |
+| 11 | [Claude CodeにISUCONを8時間完全自律で解かせるまで：3か月・159回の評価 run を振り返る](https://qiita.com/ditchcrimson/items/8435729c75961de80891) | 4LGTM | 2026-12-07 |
+| 12 | [iOSエンジニアがAIチームを編成して7領域を横断リリースするまで](https://qiita.com/pyshirakawa/items/11fa351eae4dc0373c45) | 4LGTM | 2026-12-06 |
+| 13 | [生成AIをテック記事執筆に活用することに嫌悪感があったが少し考えが変わった](https://qiita.com/ruih8gta/items/1ccccd621e79071a301a) | 3LGTM | 2026-12-07 |
+| 14 | [AIは「次の言葉を当てるだけ」なのに、なぜ考えられるのか](https://qiita.com/MURAMASA2470/items/28dadf178684a86efc5d) | 3LGTM | 2026-12-07 |
+| 15 | [成果物イメージなしでAIに飛びつくと、半日かけた資料がゴミ箱に行く](https://qiita.com/TakuyaOsada024/items/2edc7519231d931a2310) | 3LGTM | 2026-12-07 |
 
 **総合トップ 15 件**（前回も掲載されたものには 🔁 が付きます）
 
 | # | タイトル | スコア | 状態 |
 |---:|---|---:|---|
-| 1 | [Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」](https://qiita.com/nuco_d/items/281e0383bf23d851890d) | 24LGTM | 🆕 新着 |
-| 2 | [初心者がダイエットアプリ作ってみた【個人開発】](https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2) | 23LGTM | 🆕 新着 |
-| 3 | [なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと](https://qiita.com/songchong/items/cf50402859f6d83f9024) | 11LGTM | 🆕 新着 |
-| 4 | [仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える](https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9) | 10LGTM | 🆕 新着 |
-| 5 | [AI $100〜プランでもらえるAPI有効活用できてる？](https://qiita.com/i-icc/items/7b00331186a86c5a6919) | 8LGTM | 🆕 新着 |
-| 6 | [【AGENTS.md】AIは古い指示を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に](https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da) | 7LGTM | 🆕 新着 |
-| 7 | [ClaudeCodeのOpus 5.5が英語で喋りだす問題、みのるんさんの「claude-code-japanese-guard」…](https://qiita.com/inoyu-qiita/items/e3469857e012a23ed8fb) | 7LGTM | 🆕 新着 |
-| 8 | [AIが書いたコード、どこから読む？ 画面の操作から処理を追う理由](https://qiita.com/kazutoyamaura/items/f8c86aa58d177fa00d3a) | 6LGTM | 🆕 新着 |
-| 9 | [語ることが制度を変える——「財源がない」論の解体から証拠に基づく政策立案へ : システム設計視点の行動経済学 (70)](https://qiita.com/maskot1977/items/bfc96908a978c32ee14d) | 5LGTM | 🆕 新着 |
-| 10 | [GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話](https://qiita.com/shu15511551/items/a71b5715cacb83fa055c) | 5LGTM | 🆕 新着 |
-| 11 | [Opus5.5が世界最高精度のQRコードスキャナーを作った【個人開発】](https://qiita.com/yangon/items/25584d343d0345b95dbb) | 3LGTM | 🆕 新着 |
-| 12 | [2026年11月29日 今日のQiitaトレンド記事をポッドキャストで聴こう！](https://qiita.com/ennagara128/items/439cd8e8637becfb34b9) | 3LGTM | 🆕 新着 |
-| 13 | [RAG問い合わせボットの改悪をCIで検知する評価スクリプトをPythonで作る](https://qiita.com/takumi_engineer/items/3a63d0e3944d8edd628f) | 3LGTM | 🆕 新着 |
-| 14 | [2026年11月28日 今日のQiitaトレンド記事をポッドキャストで聴こう！](https://qiita.com/ennagara128/items/92377b1fb5377fb7f933) | 3LGTM | 🆕 新着 |
-| 15 | [人が手書きした記事やカンファレンス・勉強会はオワコン老害なのか](https://qiita.com/yangon/items/934ba0dab5b8397b4d58) | 2LGTM | 🆕 新着 |
+| 1 | [[AI利用無し]【実務未経験からエンジニアになって3年】挑戦を続けて広がった視野とキャリアを語ってみた](https://qiita.com/taka_xin/items/4150bee6adb63f4564c8) | 17LGTM | 🆕 新着 |
+| 2 | [数学の未解決問題に挑戦してみた](https://qiita.com/Gingnose/items/c92358931e3bd5c69c48) | 11LGTM | 🆕 新着 |
+| 3 | [エンジニアになって、大学で学んだUI/UXを考え直した](https://qiita.com/lee-jiwon/items/9c05d4b32689ad56beb9) | 9LGTM | 🆕 新着 |
+| 4 | [話しかけるだけで、プリザンターのアプリが1分半でできた](https://qiita.com/Implem/items/ed87fb7d0c01142d6e83) | 9LGTM | 🆕 新着 |
+| 5 | [QAの漏れ、AI に知識を足して防いでいませんか？ 影響調査は設計書に、テストは AI に](https://qiita.com/ryucciarati/items/ab740438a64af4b19ba8) | 7LGTM | 🆕 新着 |
+| 6 | [「AI っぽくしないで」と頼むと、画面は本当に変わるのか](https://qiita.com/suwa_nobu/items/79c04e0ec3bb0b6a7ba9) | 7LGTM | 🆕 新着 |
+| 7 | [AIとLeanがあればあの頃できなかった計算の答えを導けるが…](https://qiita.com/inuverse44/items/d2b3351fcb3a0382f0ea) | 7LGTM | 🆕 新着 |
+| 8 | [AIはどうやって文章を作り、なぜ嘘をつくのか（数式なしで図で解説）](https://qiita.com/MURAMASA2470/items/8f8bdeb670843734fb14) | 5LGTM | 🆕 新着 |
+| 9 | [VS Code + Claude Code構成をやめてClaude一本にする](https://qiita.com/yu-imamura/items/46a0e3ea56dc755ead38) | 5LGTM | 🆕 新着 |
+| 10 | [【RIP】Qwen3.8FlashNextありがとう。安らかに眠れ。](https://qiita.com/tobisako/items/031f07181d94024e2235) | 5LGTM | 🆕 新着 |
+| 11 | [Claude CodeにISUCONを8時間完全自律で解かせるまで：3か月・159回の評価 run を振り返る](https://qiita.com/ditchcrimson/items/8435729c75961de80891) | 4LGTM | 🆕 新着 |
+| 12 | [iOSエンジニアがAIチームを編成して7領域を横断リリースするまで](https://qiita.com/pyshirakawa/items/11fa351eae4dc0373c45) | 4LGTM | 🆕 新着 |
+| 13 | [生成AIをテック記事執筆に活用することに嫌悪感があったが少し考えが変わった](https://qiita.com/ruih8gta/items/1ccccd621e79071a301a) | 3LGTM | 🆕 新着 |
+| 14 | [AIは「次の言葉を当てるだけ」なのに、なぜ考えられるのか](https://qiita.com/MURAMASA2470/items/28dadf178684a86efc5d) | 3LGTM | 🆕 新着 |
+| 15 | [成果物イメージなしでAIに飛びつくと、半日かけた資料がゴミ箱に行く](https://qiita.com/TakuyaOsada024/items/2edc7519231d931a2310) | 3LGTM | 🆕 新着 |
 
 ### Reddit
 
